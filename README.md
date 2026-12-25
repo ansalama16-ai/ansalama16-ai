@@ -17,7 +17,4 @@
 - Learn new programming languages.
 - Build interesting projects.
 
-## Contact
-- GitHub: https://github.com/ansalama16-ai
-
 Thank you for visiting my profile.

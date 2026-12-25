@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello, I'm Anusha Tamang! 
 
-<!--
-**ansalama16-ai/ansalama16-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I am a Computing student at The British College.
+- I am learning Python and programming.
+- I am interested in improving my coding skills.
+- I am currently working on my programming portfolio.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- HTML
+- CSS
+- Git and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Improve my programming skills.
+- Learn new programming languages.
+- Build interesting projects.
+
+## Contact
+- GitHub: https://github.com/ansalama16-ai
+
+Thank you for visiting my profile.
